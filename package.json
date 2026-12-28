@@ -1,0 +1,21 @@
+{
+  "name": "parcela",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "write-excel-file": "^4.1.23"
+  },
+  "devDependencies": {
+    "vite": "^7.2.0"
+  }
+}
